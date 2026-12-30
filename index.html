@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SEER — Fishermen can't see underwater, but they can SEER</title>
+  <meta name="description" content="SEER is an Aqaba startup helping small fishermen read local sea conditions. Sensor sphere, app, and daily suitability guidance — without promising a catch.">
+  <meta name="theme-color" content="#0B2A3B">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="#hero" aria-label="SEER home">
+        <svg class="logo" viewBox="0 0 64 64" width="40" height="40" aria-hidden="true" focusable="false">
+          <circle cx="32" cy="32" r="26" fill="none" stroke="#F7F3EA" stroke-width="2.4"/>
+          <circle cx="32" cy="16.5" r="4" fill="#F2784B"/>
+          <path d="M12 36.5c4.6-4.6 9.2-4.6 13.8 0s9.2 4.6 13.8 0 9.2-4.6 13.8 0" fill="none" stroke="#3CC5B5" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M12 45c4.6-4.6 9.2-4.6 13.8 0s9.2 4.6 13.8 0 9.2-4.6 13.8 0" fill="none" stroke="#3CC5B5" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">SEER</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="visually-hidden" data-i18n="menu">Menu</span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#problem" data-i18n="navProblem">Problem</a></li>
+          <li><a href="#solution" data-i18n="navSolution">Solution</a></li>
+          <li><a href="#why" data-i18n="navWhy">Why SEER</a></li>
+          <li><a href="#products" data-i18n="navProducts">Products</a></li>
+          <li><a href="#about" data-i18n="navAbout">About</a></li>
+          <li><a href="#roadmap" data-i18n="navRoadmap">Roadmap</a></li>
+          <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="lang-toggle" type="button" id="lang-toggle" aria-pressed="false" lang="ar" aria-label="Switch language to Arabic">العربية</button>
+          <a class="btn btn-primary btn-small" href="#contact" data-i18n="joinPilot">Join the pilot</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <svg class="logo logo-hero" viewBox="0 0 64 64" width="96" height="96" role="img" aria-labelledby="logo-title">
+          <title id="logo-title">SEER logo: a sand circle, a coral dot, and two teal waves</title>
+          <circle cx="32" cy="32" r="26" fill="none" stroke="#F7F3EA" stroke-width="2.4"/>
+          <circle cx="32" cy="16.5" r="4" fill="#F2784B"/>
+          <path d="M12 36.5c4.6-4.6 9.2-4.6 13.8 0s9.2 4.6 13.8 0 9.2-4.6 13.8 0" fill="none" stroke="#3CC5B5" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M12 45c4.6-4.6 9.2-4.6 13.8 0s9.2 4.6 13.8 0 9.2-4.6 13.8 0" fill="none" stroke="#3CC5B5" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <p class="eyebrow" data-i18n="heroPlace">Aqaba, Jordan</p>
+        <h1 id="hero-title">SEER</h1>
+        <p class="slogan" data-i18n="slogan">Fishermen can't see underwater, but they can SEER.</p>
+        <a class="btn btn-primary" href="#contact" data-i18n="joinPilot">Join the pilot</a>
+      </div>
+      <div class="hero-waves" aria-hidden="true">
+        <svg class="wave wave-back" viewBox="0 0 2880 180" preserveAspectRatio="none">
+          <path d="M0,96 C180,160 360,32 540,96 C720,160 900,32 1080,96 C1260,160 1350,80 1440,96 C1620,160 1800,32 1980,96 C2160,160 2340,32 2520,96 C2700,160 2790,80 2880,96 L2880,180 L0,180 Z"></path>
+        </svg>
+        <svg class="wave wave-mid" viewBox="0 0 2880 180" preserveAspectRatio="none">
+          <path d="M0,110 C200,50 400,160 600,110 C800,60 1000,150 1200,110 C1320,84 1380,120 1440,110 C1640,50 1840,160 2040,110 C2240,60 2440,150 2640,110 C2760,84 2820,120 2880,110 L2880,180 L0,180 Z"></path>
+        </svg>
+        <svg class="wave wave-front" viewBox="0 0 2880 180" preserveAspectRatio="none">
+          <path d="M0,128 C160,88 320,168 480,128 C640,88 800,168 960,128 C1120,88 1280,168 1440,128 C1600,88 1760,168 1920,128 C2080,88 2240,168 2400,128 C2560,88 2720,168 2880,128 L2880,180 L0,180 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section section-sand" id="problem" aria-labelledby="problem-title">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="problemEyebrow">The problem</p>
+        <h2 id="problem-title" data-i18n="problemTitle">Little local data for the next fishing spot</h2>
+        <p class="lead" data-i18n="problemLead">Fishermen in Aqaba often choose where to fish with little local data about the water in front of them.</p>
+        <div class="stat-grid">
+          <article class="stat-card reveal">
+            <p class="stat-number" data-i18n="stat1Number">about 1 in 4</p>
+            <p class="stat-label" data-i18n="stat1Label">boats returned empty</p>
+          </article>
+          <article class="stat-card reveal">
+            <p class="stat-number" data-i18n="stat2Number">about 80 of 350+</p>
+            <p class="stat-label" data-i18n="stat2Label">licensed fishermen fished all year</p>
+          </article>
+        </div>
+        <p class="source" data-i18n="problemSource">Source: JREDS/GIZ booklet, Local Fish in Aqaba (2015).</p>
+      </div>
+    </section>
+
+    <section class="section section-navy" id="solution" aria-labelledby="solution-title">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="solutionEyebrow">The solution</p>
+        <h2 id="solution-title" data-i18n="solutionTitle">Measure, match, guide, record</h2>
+        <p class="lead" data-i18n="solutionLead">A sensor sphere and app compare sea conditions and catch records to show high, medium, or low suitability. SEER does not promise a catch.</p>
+
+        <ol class="flow">
+          <li class="flow-step reveal">
+            <span class="flow-index">01</span>
+            <h3 data-i18n="flowMeasure">Measure</h3>
+            <p data-i18n="flowMeasureText">Read local sea conditions from the boat.</p>
+          </li>
+          <li class="flow-step reveal">
+            <span class="flow-index">02</span>
+            <h3 data-i18n="flowMatch">Match</h3>
+            <p data-i18n="flowMatchText">Compare those readings with catch records and local species.</p>
+          </li>
+          <li class="flow-step reveal">
+            <span class="flow-index">03</span>
+            <h3 data-i18n="flowGuide">Guide</h3>
+            <p data-i18n="flowGuideText">Show high, medium, or low suitability for the day.</p>
+          </li>
+          <li class="flow-step reveal">
+            <span class="flow-index">04</span>
+            <h3 data-i18n="flowRecord">Record</h3>
+            <p data-i18n="flowRecordText">Save the trip so later advice can learn from real catches.</p>
+          </li>
+        </ol>
+
+        <div class="demo reveal" id="demo">
+          <div class="demo-head">
+            <h3 data-i18n="demoTitle">Suitability demo</h3>
+            <p class="demo-note" data-i18n="demoNote">Illustrative demo, not real predictions</p>
+          </div>
+          <p class="demo-copy" data-i18n="demoCopy">Move the sliders to see how temperature and depth change a simple suitability label for two local species. This is a teaching example, not a forecast.</p>
+
+          <div class="demo-controls">
+            <label class="slider-field" for="temp-slider">
+              <span class="slider-label">
+                <span data-i18n="demoTemp">Temperature</span>
+                <output id="temp-value" for="temp-slider" dir="ltr">26°C</output>
+              </span>
+              <input id="temp-slider" type="range" min="18" max="32" step="0.5" value="26" aria-valuemin="18" aria-valuemax="32">
+              <span class="slider-scale"><span dir="ltr" data-i18n="tempMin">18°C</span><span dir="ltr" data-i18n="tempMax">32°C</span></span>
+            </label>
+            <label class="slider-field" for="depth-slider">
+              <span class="slider-label">
+                <span data-i18n="demoDepth">Depth</span>
+                <output id="depth-value" for="depth-slider" dir="ltr">12 m</output>
+              </span>
+              <input id="depth-slider" type="range" min="0" max="60" step="1" value="12" aria-valuemin="0" aria-valuemax="60">
+              <span class="slider-scale"><span dir="ltr" data-i18n="depthMin">0 m</span><span dir="ltr" data-i18n="depthMax">60 m</span></span>
+            </label>
+          </div>
+
+          <div class="species-grid">
+            <article class="species-card" id="snapper-card">
+              <h4 data-i18n="snapper">Snapper</h4>
+              <p class="species-range" dir="ltr" data-i18n="snapperRange">24–29°C · 5–30 m</p>
+              <p class="suitability" id="snapper-suitability" data-level="high">High</p>
+            </article>
+            <article class="species-card" id="mackerel-card">
+              <h4 data-i18n="mackerel">Mackerel</h4>
+              <p class="species-range" dir="ltr" data-i18n="mackerelRange">20–26°C · 0–15 m</p>
+              <p class="suitability" id="mackerel-suitability" data-level="medium">Medium</p>
+            </article>
+          </div>
+          <p class="demo-legend" data-i18n="demoLegend">High: temperature and depth both in range. Medium: one of the two is in range. Low: neither is in range.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sand" id="why" aria-labelledby="why-title">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="whyEyebrow">Why SEER</p>
+        <h2 id="why-title" data-i18n="whyTitle">Built around the boat, the catch, and the cost</h2>
+        <div class="card-grid four">
+          <article class="info-card reveal">
+            <h3 data-i18n="why1Title">Boat-level readings</h3>
+            <p data-i18n="why1Text">Conditions are measured where the fisherman actually works, not only from distant averages.</p>
+          </article>
+          <article class="info-card reveal">
+            <h3 data-i18n="why2Title">Local Aqaba species</h3>
+            <p data-i18n="why2Text">Guidance is framed around species fishermen in Aqaba already know and target.</p>
+          </article>
+          <article class="info-card reveal">
+            <h3 data-i18n="why3Title">Learning from catches</h3>
+            <p data-i18n="why3Text">Catch records help the advice stay tied to what fishermen actually bring back.</p>
+          </article>
+          <article class="info-card reveal">
+            <h3 data-i18n="why4Title">Affordable</h3>
+            <p data-i18n="why4Text">The tools are meant to stay within reach of small fishing boats.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-navy" id="products" aria-labelledby="products-title">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="productsEyebrow">Products</p>
+        <h2 id="products-title" data-i18n="productsTitle">Three pieces of one daily picture</h2>
+        <div class="card-grid three">
+          <article class="product-card reveal">
+            <p class="status" data-i18n="statusDev">In development</p>
+            <h3 data-i18n="product1Title">Smart Sphere</h3>
+            <p data-i18n="product1Text">A sensor sphere for boat-level sea readings.</p>
+          </article>
+          <article class="product-card reveal">
+            <p class="status" data-i18n="statusDev">In development</p>
+            <h3 data-i18n="product2Title">SEER app</h3>
+            <p data-i18n="product2Text">An app that turns readings and catch records into simple suitability guidance.</p>
+          </article>
+          <article class="product-card reveal">
+            <p class="status status-planned" data-i18n="statusPlanned">Planned</p>
+            <h3 data-i18n="product3Title">Data insights</h3>
+            <p data-i18n="product3Text">A later view of recorded conditions and catches.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sand" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div>
+          <p class="eyebrow" data-i18n="aboutEyebrow">About</p>
+          <h2 id="about-title" data-i18n="aboutTitle">Started in Aqaba, with fishermen and a prototype</h2>
+          <p class="lead" data-i18n="aboutLead">SEER is a startup from Aqaba, Jordan. The work so far is early, practical, and close to the people who fish these waters.</p>
+        </div>
+        <ul class="about-list">
+          <li class="reveal" data-i18n="about1">Founded at the Blue Economy Hackathon, where the team placed 3rd.</li>
+          <li class="reveal" data-i18n="about2">Shaped by interviews with fishermen and experts.</li>
+          <li class="reveal" data-i18n="about3">An ESP32 prototype measures temperature and dissolved solids.</li>
+          <li class="reveal" data-i18n="about4">A test web app explores how guidance could be shown.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-navy" id="vision" aria-labelledby="vision-title">
+      <div class="wrap split">
+        <article class="vision-card reveal">
+          <p class="eyebrow" data-i18n="visionEyebrow">Vision</p>
+          <h2 id="vision-title" data-i18n="visionTitle">Know the water before fishing</h2>
+          <p data-i18n="visionText">Every small fisherman in the Red Sea knows the water before fishing.</p>
+        </article>
+        <article class="vision-card reveal">
+          <p class="eyebrow" data-i18n="missionEyebrow">Mission</p>
+          <h2 data-i18n="missionTitle">Simple daily advice</h2>
+          <p data-i18n="missionText">Turn sea readings and fishermen's experience into simple daily advice.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-sand" id="values" aria-labelledby="values-title">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="valuesEyebrow">Values</p>
+        <h2 id="values-title" data-i18n="valuesTitle">How SEER wants to work</h2>
+        <div class="card-grid four">
+          <article class="info-card reveal">
+            <h3 data-i18n="value1">Respect experience</h3>
+            <p data-i18n="value1Text">Fishermen already read the sea. SEER should add to that knowledge.</p>
+          </article>
+          <article class="info-card reveal">
+            <h3 data-i18n="value2">Honesty</h3>
+            <p data-i18n="value2Text">Show suitability clearly, and never promise a catch.</p>
+          </article>
+          <article class="info-card reveal">
+            <h3 data-i18n="value3">Affordability</h3>
+            <p data-i18n="value3Text">Keep the tools practical for small boats.</p>
+          </article>
+          <article class="info-card reveal">
+            <h3 data-i18n="value4">Care for the sea</h3>
+            <p data-i18n="value4Text">Better local knowledge should support careful fishing.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-navy" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="roadmapEyebrow">Roadmap</p>
+        <h2 id="roadmap-title" data-i18n="roadmapTitle">From setup to growth</h2>
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <p class="timeline-date" data-i18n="road1Date">Jan–Mar 2027</p>
+            <h3 data-i18n="road1Title">Setup</h3>
+            <p data-i18n="road1Text">Prepare the sphere, app, and pilot with local fishermen.</p>
+          </li>
+          <li class="timeline-item reveal">
+            <p class="timeline-date" data-i18n="road2Date">Apr–Sep 2027</p>
+            <h3 data-i18n="road2Title">Launch</h3>
+            <p data-i18n="road2Text">Run the pilot and learn from daily use on the water.</p>
+          </li>
+          <li class="timeline-item reveal">
+            <p class="timeline-date" data-i18n="road3Date">From Oct 2027</p>
+            <h3 data-i18n="road3Title">Growth</h3>
+            <p data-i18n="road3Text">Extend the same approach to more small fishermen in the Red Sea.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-sand" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+          <h2 id="contact-title" data-i18n="contactTitle">Join the pilot or write to us</h2>
+          <p class="lead" data-i18n="contactLead">Tell us who you are and how you would like to take part. Placeholders below will be replaced with real contact details.</p>
+          <ul class="contact-details">
+            <li>
+              <span data-i18n="contactEmailLabel">Email</span>
+              <span>[email]</span>
+            </li>
+            <li>
+              <span data-i18n="contactPhoneLabel">Phone</span>
+              <span>[phone]</span>
+            </li>
+            <li>
+              <span data-i18n="contactSocialLabel">Social</span>
+              <span>[social links]</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" name="contact" method="POST" action="success.html" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="visually-hidden">
+            <label>Do not fill this in if you are human: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+          </p>
+          <label for="name">
+            <span data-i18n="formName">Name</span>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </label>
+          <label for="email">
+            <span data-i18n="formEmail">Email</span>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </label>
+          <label for="message">
+            <span data-i18n="formMessage">Message</span>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit" data-i18n="formSend">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>SEER · <span data-i18n="heroPlace">Aqaba, Jordan</span></p>
+      <p data-i18n="footerNote">Suitability guidance is not a promise of a catch.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
