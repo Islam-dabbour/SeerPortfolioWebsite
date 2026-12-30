@@ -27,7 +27,7 @@ Open `http://127.0.0.1:8000`.
 2. Publish directory: `.` (already set in `netlify.toml`).
 3. After the first deploy, open **Forms** in the Netlify dashboard to see `contact` submissions.
 
-The contact form uses Netlify Forms (`data-netlify="true"`). Email, phone, and social details stay as `[email]`, `[phone]`, and `[social links]` until real values are added.
+The contact form uses Netlify Forms (`data-netlify="true"`). The page currently shows sample contact details for the project: `hello@seer-aqaba.example`, `+962 3 555 0148`, and example Instagram, LinkedIn, and Facebook links.
 
 ## Notes
 

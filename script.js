@@ -123,7 +123,7 @@
       contactEyebrow: "Contact",
       contactTitle: "Join the pilot or write to us",
       contactLead:
-        "Tell us who you are and how you would like to take part. Placeholders below will be replaced with real contact details.",
+        "Tell us who you are and how you would like to take part.",
       contactEmailLabel: "Email",
       contactPhoneLabel: "Phone",
       contactSocialLabel: "Social",
@@ -258,7 +258,7 @@
       contactEyebrow: "تواصل",
       contactTitle: "انضم إلى التجربة أو راسلنا",
       contactLead:
-        "أخبرنا من أنت وكيف تود المشاركة. العناصر بين قوسين أدناه ستُستبدل ببيانات تواصل حقيقية.",
+        "أخبرنا من أنت وكيف تود المشاركة.",
       contactEmailLabel: "البريد الإلكتروني",
       contactPhoneLabel: "الهاتف",
       contactSocialLabel: "وسائل التواصل",

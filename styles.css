@@ -650,6 +650,23 @@ input[type="range"] {
   color: #0f6f66;
 }
 
+.contact-details a {
+  color: var(--navy);
+  width: fit-content;
+  text-underline-offset: 0.15em;
+}
+
+html[dir="rtl"] .contact-details a[dir="ltr"] {
+  justify-self: start;
+  text-align: right;
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 1rem;
+}
+
 .contact-form {
   background: #fff;
   padding: 1.3rem;
