@@ -156,14 +156,17 @@
       road3Text:
         "A later target is to extend the same approach to more small-scale fishermen in the Red Sea and wider Gulf region.",
       contactEyebrow: "Contact",
-      contactTitle: "Pilot registration is not open yet",
+      contactTitle: "Contact SEER",
       contactLead:
-        "No public email, phone number, or social accounts are published for SEER yet. Online message sending is also not available on this site.",
+        "Use the website, email, or phone number below. Online form submission is not available on this site.",
+      contactWebsiteLabel: "Website",
+      contactEmailLabel: "Email",
+      contactPhoneLabel: "Phone",
       contactNoticeTitle: "No submission form yet",
       contactNoticeText:
         "This website is hosted as a static site and has no configured form service. A message cannot be sent from this page, and no confirmation of delivery will be shown.",
       contactNoticeFollow:
-        "When a real contact channel is available, it will be published here.",
+        "To get in touch, use the email address or phone number listed here.",
       footerNote:
         "SEER does not detect fish, guarantee a catch, or determine legal fishing permissions.",
       pageTitle: "SEER — Environmental measurements for fishing decisions",
@@ -339,14 +342,17 @@
       road3Text:
         "الهدف اللاحق هو توسيع النهج نفسه ليشمل مزيدًا من صغار الصيادين في البحر الأحمر ومنطقة الخليج الأوسع.",
       contactEyebrow: "تواصل",
-      contactTitle: "التسجيل في التجربة غير متاح بعد",
+      contactTitle: "تواصل مع SEER",
       contactLead:
-        "لا يوجد بريد إلكتروني أو رقم هاتف أو حسابات تواصل عامة منشورة لـ SEER بعد. إرسال الرسائل عبر الإنترنت غير متاح أيضًا على هذا الموقع.",
+        "استخدم الموقع أو البريد الإلكتروني أو رقم الهاتف أدناه. إرسال النموذج عبر الإنترنت غير متاح على هذا الموقع.",
+      contactWebsiteLabel: "الموقع",
+      contactEmailLabel: "البريد الإلكتروني",
+      contactPhoneLabel: "الهاتف",
       contactNoticeTitle: "لا يوجد نموذج إرسال بعد",
       contactNoticeText:
         "هذا الموقع مستضاف كموقع ثابت وليس لديه خدمة نماذج مهيأة. لا يمكن إرسال رسالة من هذه الصفحة، ولن تظهر أي تأكيد بالتسليم.",
       contactNoticeFollow:
-        "عندما تتوفر قناة تواصل حقيقية، ستُنشر هنا.",
+        "للتواصل، استخدم البريد الإلكتروني أو رقم الهاتف المذكورين هنا.",
       footerNote:
         "SEER لا تكشف الأسماك، ولا تضمن مصيدًا، ولا تحدد أذونات الصيد القانونية.",
       pageTitle: "SEER — قياسات بيئية لقرارات الصيد",

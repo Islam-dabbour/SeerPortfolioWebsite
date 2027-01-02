@@ -6,7 +6,7 @@ Plain HTML, CSS, and JavaScript. No framework and no application backend in this
 
 ## Files
 
-- `index.html` — page content, language toggle, suitability demo, and contact status
+- `index.html` — page content, language toggle, suitability demo, and contact details
 - `styles.css` — ocean theme, mobile-first layout, RTL, reduced-motion support
 - `script.js` — English/Arabic switching, mobile menu, demo sliders, scroll-in animation
 - `success.html` — honest status page; it does not claim that a message was sent
@@ -32,15 +32,18 @@ The project is deployed on Vercel as a static site. Publish the repository root.
 
 ## Contact
 
-No public email, phone number, or social accounts are published.
+Published contact details:
 
-The previous Netlify form cannot run on Vercel. This repository has no form provider, API key, or other submission backend. The contact section therefore explains that pilot registration and online message sending are not available yet. The site does not show a fake success confirmation.
+- Website: https://seerportfolio.vercel.app/
+- Email: hello@seer-aqaba.com
+- Phone: +962 3 555 0148
 
-To add a real contact channel later:
+The previous Netlify form cannot run on Vercel. This repository has no form provider, API key, or other submission backend. The contact section therefore lists the published website, email, and phone number, and explains that online form submission is not available. The site does not show a fake success confirmation.
 
-1. Publish only verified contact details.
-2. If a form is added, configure a provider that works on Vercel, such as a hosted form endpoint or a serverless function with the required environment variables.
-3. Do not restore `success.html` as a delivery confirmation unless a real submission has succeeded.
+To add a working form later:
+
+1. Configure a provider that works on Vercel, such as a hosted form endpoint or a serverless function with the required environment variables.
+2. Do not restore `success.html` as a delivery confirmation unless a real submission has succeeded.
 
 No environment variables are required for the current static site.
 
