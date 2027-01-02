@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SEER — Fishermen can't see underwater, but they can SEER</title>
-  <meta name="description" content="SEER is an Aqaba startup helping small fishermen read local sea conditions. Sensor sphere, app, and daily suitability guidance — without promising a catch.">
+  <title>SEER — Environmental measurements for fishing decisions</title>
+  <meta name="description" content="SEER is an early-stage marine technology project in Aqaba, Jordan. An ESP32 prototype measures temperature and TDS. Species guidance, GPS, maps, and catch logging are planned.">
   <meta name="theme-color" content="#0B2A3B">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-page="home">
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
   <header class="site-header" id="top">
@@ -36,15 +36,16 @@
         <ul class="nav-links">
           <li><a href="#problem" data-i18n="navProblem">Problem</a></li>
           <li><a href="#solution" data-i18n="navSolution">Solution</a></li>
-          <li><a href="#why" data-i18n="navWhy">Why SEER</a></li>
           <li><a href="#products" data-i18n="navProducts">Products</a></li>
           <li><a href="#about" data-i18n="navAbout">About</a></li>
+          <li><a href="#vision" data-i18n="navVision">Vision</a></li>
+          <li><a href="#values" data-i18n="navValues">Values</a></li>
           <li><a href="#roadmap" data-i18n="navRoadmap">Roadmap</a></li>
           <li><a href="#contact" data-i18n="navContact">Contact</a></li>
         </ul>
         <div class="nav-actions">
           <button class="lang-toggle" type="button" id="lang-toggle" aria-pressed="false" lang="ar" aria-label="Switch language to Arabic">العربية</button>
-          <a class="btn btn-primary btn-small" href="#contact" data-i18n="joinPilot">Join the pilot</a>
+          <a class="btn btn-primary btn-small" href="#products" data-i18n="viewStatus">Project status</a>
         </div>
       </div>
     </nav>
@@ -62,8 +63,9 @@
         </svg>
         <p class="eyebrow" data-i18n="heroPlace">Aqaba, Jordan</p>
         <h1 id="hero-title">SEER</h1>
-        <p class="slogan" data-i18n="slogan">Fishermen can't see underwater, but they can SEER.</p>
-        <a class="btn btn-primary" href="#contact" data-i18n="joinPilot">Join the pilot</a>
+        <p class="slogan" data-i18n="slogan">Environmental measurements to support fishing decisions.</p>
+        <p class="hero-note" data-i18n="heroNote">SEER does not detect fish underwater, guarantee a catch, or decide whether a fish may legally be caught.</p>
+        <a class="btn btn-primary" href="#products" data-i18n="viewStatus">Project status</a>
       </div>
       <div class="hero-waves" aria-hidden="true">
         <svg class="wave wave-back" viewBox="0 0 2880 180" preserveAspectRatio="none">
@@ -83,12 +85,15 @@
         <p class="eyebrow" data-i18n="problemEyebrow">The problem</p>
         <h2 id="problem-title" data-i18n="problemTitle">Little local data for the next fishing spot</h2>
         <p class="lead" data-i18n="problemLead">Fishermen in Aqaba often choose where to fish with little local data about the water in front of them.</p>
+        <p class="history-note" data-i18n="problemHistory">The figures below are historical data from 2015. They are not current statistics.</p>
         <div class="stat-grid">
           <article class="stat-card reveal">
+            <p class="stat-kicker" data-i18n="statHistorical">Historical, 2015</p>
             <p class="stat-number" data-i18n="stat1Number">about 1 in 4</p>
             <p class="stat-label" data-i18n="stat1Label">boats returned empty</p>
           </article>
           <article class="stat-card reveal">
+            <p class="stat-kicker" data-i18n="statHistorical">Historical, 2015</p>
             <p class="stat-number" data-i18n="stat2Number">about 80 of 350+</p>
             <p class="stat-label" data-i18n="stat2Label">licensed fishermen fished all year</p>
           </article>
@@ -101,37 +106,41 @@
       <div class="wrap">
         <p class="eyebrow" data-i18n="solutionEyebrow">The solution</p>
         <h2 id="solution-title" data-i18n="solutionTitle">Measure, match, guide, record</h2>
-        <p class="lead" data-i18n="solutionLead">A sensor sphere and app compare sea conditions and catch records to show high, medium, or low suitability. SEER does not promise a catch.</p>
+        <p class="lead" data-i18n="solutionLead">SEER aims to support fishermen's decisions with environmental measurements and local knowledge. Temperature and TDS readings can help describe local water conditions. Species suitability guidance is planned, not a completed feature. SEER does not identify fish or determine legal fishing permissions.</p>
 
         <ol class="flow">
           <li class="flow-step reveal">
             <span class="flow-index">01</span>
+            <p class="status" data-i18n="statusExisting">Existing prototype</p>
             <h3 data-i18n="flowMeasure">Measure</h3>
-            <p data-i18n="flowMeasureText">Read local sea conditions from the boat.</p>
+            <p data-i18n="flowMeasureText">The ESP32 prototype measures water temperature and TDS. GPS and maps are planned.</p>
           </li>
           <li class="flow-step reveal">
             <span class="flow-index">02</span>
+            <p class="status status-planned" data-i18n="statusPlanned">Planned</p>
             <h3 data-i18n="flowMatch">Match</h3>
-            <p data-i18n="flowMatchText">Compare those readings with catch records and local species.</p>
+            <p data-i18n="flowMatchText">Species suitability assessments are planned. They are not available as a finished tool.</p>
           </li>
           <li class="flow-step reveal">
             <span class="flow-index">03</span>
+            <p class="status status-planned" data-i18n="statusPlanned">Planned</p>
             <h3 data-i18n="flowGuide">Guide</h3>
-            <p data-i18n="flowGuideText">Show high, medium, or low suitability for the day.</p>
+            <p data-i18n="flowGuideText">Practical guidance from measurements and local knowledge is planned. It will not promise a catch.</p>
           </li>
           <li class="flow-step reveal">
             <span class="flow-index">04</span>
+            <p class="status status-planned" data-i18n="statusPlanned">Planned</p>
             <h3 data-i18n="flowRecord">Record</h3>
-            <p data-i18n="flowRecordText">Save the trip so later advice can learn from real catches.</p>
+            <p data-i18n="flowRecordText">Catch logging is planned so later work can learn from real trips.</p>
           </li>
         </ol>
 
         <div class="demo reveal" id="demo">
           <div class="demo-head">
             <h3 data-i18n="demoTitle">Suitability demo</h3>
-            <p class="demo-note" data-i18n="demoNote">Illustrative demo, not real predictions</p>
+            <p class="demo-note" data-i18n="demoNote">Illustrative demo, not a scientifically validated prediction model</p>
           </div>
-          <p class="demo-copy" data-i18n="demoCopy">Move the sliders to see how temperature and depth change a simple suitability label for two local species. This is a teaching example, not a forecast.</p>
+          <p class="demo-copy" data-i18n="demoCopy">Move the sliders to see how temperature and depth change a simple suitability label for two local species. Depth is part of this teaching example. The current prototype measures temperature and TDS, not depth. This is not a forecast, a fish detection tool, or a legal assessment.</p>
 
           <div class="demo-controls">
             <label class="slider-field" for="temp-slider">
@@ -161,7 +170,7 @@
             <article class="species-card" id="mackerel-card">
               <h4 data-i18n="mackerel">Mackerel</h4>
               <p class="species-range" dir="ltr" data-i18n="mackerelRange">20–26°C · 0–15 m</p>
-              <p class="suitability" id="mackerel-suitability" data-level="medium">Medium</p>
+              <p class="suitability" id="mackerel-suitability" data-level="high">High</p>
             </article>
           </div>
           <p class="demo-legend" data-i18n="demoLegend">High: temperature and depth both in range. Medium: one of the two is in range. Low: neither is in range.</p>
@@ -172,23 +181,23 @@
     <section class="section section-sand" id="why" aria-labelledby="why-title">
       <div class="wrap">
         <p class="eyebrow" data-i18n="whyEyebrow">Why SEER</p>
-        <h2 id="why-title" data-i18n="whyTitle">Built around the boat, the catch, and the cost</h2>
+        <h2 id="why-title" data-i18n="whyTitle">Built around local water, local knowledge, and practical tools</h2>
         <div class="card-grid four">
           <article class="info-card reveal">
-            <h3 data-i18n="why1Title">Boat-level readings</h3>
-            <p data-i18n="why1Text">Conditions are measured where the fisherman actually works, not only from distant averages.</p>
+            <h3 data-i18n="why1Title">Local measurements</h3>
+            <p data-i18n="why1Text">The prototype is meant to measure conditions in the water being considered, starting with temperature and TDS.</p>
           </article>
           <article class="info-card reveal">
-            <h3 data-i18n="why2Title">Local Aqaba species</h3>
-            <p data-i18n="why2Text">Guidance is framed around species fishermen in Aqaba already know and target.</p>
+            <h3 data-i18n="why2Title">Local knowledge</h3>
+            <p data-i18n="why2Text">The project aims to support decisions with environmental measurements and fishermen's experience.</p>
           </article>
           <article class="info-card reveal">
-            <h3 data-i18n="why3Title">Learning from catches</h3>
-            <p data-i18n="why3Text">Catch records help the advice stay tied to what fishermen actually bring back.</p>
+            <h3 data-i18n="why3Title">Honest limits</h3>
+            <p data-i18n="why3Text">SEER does not detect fish, guarantee a catch, or decide whether fishing is legally permitted.</p>
           </article>
           <article class="info-card reveal">
-            <h3 data-i18n="why4Title">Affordable</h3>
-            <p data-i18n="why4Text">The tools are meant to stay within reach of small fishing boats.</p>
+            <h3 data-i18n="why4Title">Accessible tools</h3>
+            <p data-i18n="why4Text">The tools are meant to stay practical for small-scale fishermen.</p>
           </article>
         </div>
       </div>
@@ -197,22 +206,59 @@
     <section class="section section-navy" id="products" aria-labelledby="products-title">
       <div class="wrap">
         <p class="eyebrow" data-i18n="productsEyebrow">Products</p>
-        <h2 id="products-title" data-i18n="productsTitle">Three pieces of one daily picture</h2>
-        <div class="card-grid three">
+        <h2 id="products-title" data-i18n="productsTitle">What exists now, and what is planned</h2>
+        <p class="lead" data-i18n="productsLead">The Smart Sphere prototype and the software foundation already exist. The intended workflow is Measure → Match → Guide → Record. Only measurement is available in the prototype today. Location tools, species guidance, catch logging, and further insights are planned.</p>
+
+        <div class="system-map reveal" aria-labelledby="system-map-title">
+          <h3 id="system-map-title" data-i18n="systemTitle">How the pieces relate</h3>
+          <p class="system-note" data-i18n="systemNote">This diagram shows the project structure. It is not a photograph of hardware or the application.</p>
+          <ol class="system-flow">
+            <li>
+              <p class="status" data-i18n="statusExisting">Existing prototype</p>
+              <strong data-i18n="systemHardware">Smart Sphere</strong>
+              <span data-i18n="systemHardwareText">ESP32 prototype · temperature and TDS</span>
+            </li>
+            <li>
+              <p class="status" data-i18n="statusSoftware">Existing software</p>
+              <strong data-i18n="systemSoftware">Test web app and backend</strong>
+              <span data-i18n="systemSoftwareText">API and database foundation</span>
+            </li>
+            <li>
+              <p class="status status-planned" data-i18n="statusPlanned">Planned</p>
+              <strong data-i18n="systemPlanned">Field tools</strong>
+              <span data-i18n="systemPlannedText">GPS, maps, suitability, catch logs</span>
+            </li>
+          </ol>
+        </div>
+
+        <div class="product-groups">
           <article class="product-card reveal">
-            <p class="status" data-i18n="statusDev">In development</p>
+            <p class="status" data-i18n="statusExisting">Existing prototype</p>
             <h3 data-i18n="product1Title">Smart Sphere</h3>
-            <p data-i18n="product1Text">A sensor sphere for boat-level sea readings.</p>
+            <ul class="plain-list">
+              <li data-i18n="product1Item1">ESP32-based hardware</li>
+              <li data-i18n="product1Item2">Temperature measurement</li>
+              <li data-i18n="product1Item3">TDS measurement</li>
+            </ul>
           </article>
           <article class="product-card reveal">
-            <p class="status" data-i18n="statusDev">In development</p>
-            <h3 data-i18n="product2Title">SEER app</h3>
-            <p data-i18n="product2Text">An app that turns readings and catch records into simple suitability guidance.</p>
+            <p class="status" data-i18n="statusSoftware">Existing software</p>
+            <h3 data-i18n="product2Title">Software foundation</h3>
+            <ul class="plain-list">
+              <li data-i18n="product2Item1">Test web application</li>
+              <li data-i18n="product2Item2">Backend/API and database implementation</li>
+            </ul>
           </article>
           <article class="product-card reveal">
             <p class="status status-planned" data-i18n="statusPlanned">Planned</p>
-            <h3 data-i18n="product3Title">Data insights</h3>
-            <p data-i18n="product3Text">A later view of recorded conditions and catches.</p>
+            <h3 data-i18n="product3Title">Planned capabilities</h3>
+            <ul class="plain-list">
+              <li data-i18n="product3Item1">GPS integration</li>
+              <li data-i18n="product3Item2">Maps and location-based information</li>
+              <li data-i18n="product3Item3">Species suitability assessments</li>
+              <li data-i18n="product3Item4">Catch logging</li>
+              <li data-i18n="product3Item5">Further data insights</li>
+            </ul>
           </article>
         </div>
       </div>
@@ -222,14 +268,14 @@
       <div class="wrap about-grid">
         <div>
           <p class="eyebrow" data-i18n="aboutEyebrow">About</p>
-          <h2 id="about-title" data-i18n="aboutTitle">Started in Aqaba, with fishermen and a prototype</h2>
-          <p class="lead" data-i18n="aboutLead">SEER is a startup from Aqaba, Jordan. The work so far is early, practical, and close to the people who fish these waters.</p>
+          <h2 id="about-title" data-i18n="aboutTitle">An early-stage marine technology project in Aqaba</h2>
+          <p class="lead" data-i18n="aboutLead">SEER is an early-stage marine technology project based in Aqaba, Jordan. The work so far is practical and still in development.</p>
         </div>
         <ul class="about-list">
-          <li class="reveal" data-i18n="about1">Founded at the Blue Economy Hackathon, where the team placed 3rd.</li>
-          <li class="reveal" data-i18n="about2">Shaped by interviews with fishermen and experts.</li>
-          <li class="reveal" data-i18n="about3">An ESP32 prototype measures temperature and dissolved solids.</li>
-          <li class="reveal" data-i18n="about4">A test web app explores how guidance could be shown.</li>
+          <li class="reveal" data-i18n="about1">The project achieved third place at the Blue Economy Hackathon.</li>
+          <li class="reveal" data-i18n="about2">The existing ESP32 prototype measures water temperature and TDS.</li>
+          <li class="reveal" data-i18n="about3">A test web application and backend have been developed.</li>
+          <li class="reveal" data-i18n="about4">GPS, maps, species suitability guidance, and catch logging are planned or in development, not completed.</li>
         </ul>
       </div>
     </section>
@@ -238,13 +284,13 @@
       <div class="wrap split">
         <article class="vision-card reveal">
           <p class="eyebrow" data-i18n="visionEyebrow">Vision</p>
-          <h2 id="vision-title" data-i18n="visionTitle">Know the water before fishing</h2>
-          <p data-i18n="visionText">Every small fisherman in the Red Sea knows the water before fishing.</p>
+          <h2 id="vision-title" data-i18n="visionTitle">Data-supported fishing for small-scale fishermen</h2>
+          <p data-i18n="visionText">To make data-supported and responsible fishing accessible to small-scale fishermen across the Red Sea and the wider Gulf region.</p>
         </article>
         <article class="vision-card reveal">
           <p class="eyebrow" data-i18n="missionEyebrow">Mission</p>
-          <h2 data-i18n="missionTitle">Simple daily advice</h2>
-          <p data-i18n="missionText">Turn sea readings and fishermen's experience into simple daily advice.</p>
+          <h2 data-i18n="missionTitle">Measurements, technology, and local knowledge</h2>
+          <p data-i18n="missionText">To combine marine environmental measurements, technology and local fishing knowledge into practical tools that help fishermen better understand their fishing environments and make informed decisions.</p>
         </article>
       </div>
     </section>
@@ -253,22 +299,26 @@
       <div class="wrap">
         <p class="eyebrow" data-i18n="valuesEyebrow">Values</p>
         <h2 id="values-title" data-i18n="valuesTitle">How SEER wants to work</h2>
-        <div class="card-grid four">
+        <div class="card-grid five">
           <article class="info-card reveal">
-            <h3 data-i18n="value1">Respect experience</h3>
+            <h3 data-i18n="value1">Respect for experience</h3>
             <p data-i18n="value1Text">Fishermen already read the sea. SEER should add to that knowledge.</p>
           </article>
           <article class="info-card reveal">
-            <h3 data-i18n="value2">Honesty</h3>
-            <p data-i18n="value2Text">Show suitability clearly, and never promise a catch.</p>
+            <h3 data-i18n="value2">Honesty and scientific integrity</h3>
+            <p data-i18n="value2Text">Show what is measured, what is planned, and never promise a catch.</p>
           </article>
           <article class="info-card reveal">
-            <h3 data-i18n="value3">Affordability</h3>
-            <p data-i18n="value3Text">Keep the tools practical for small boats.</p>
+            <h3 data-i18n="value3">Affordability and accessibility</h3>
+            <p data-i18n="value3Text">Keep the tools practical and reachable for small-scale fishermen.</p>
           </article>
           <article class="info-card reveal">
-            <h3 data-i18n="value4">Care for the sea</h3>
-            <p data-i18n="value4Text">Better local knowledge should support careful fishing.</p>
+            <h3 data-i18n="value4">Adaptability</h3>
+            <p data-i18n="value4Text">Learn from local conditions, field use, and fishermen's experience.</p>
+          </article>
+          <article class="info-card reveal">
+            <h3 data-i18n="value5">Marine responsibility</h3>
+            <p data-i18n="value5Text">Better local knowledge should support careful, responsible fishing.</p>
           </article>
         </div>
       </div>
@@ -277,22 +327,22 @@
     <section class="section section-navy" id="roadmap" aria-labelledby="roadmap-title">
       <div class="wrap">
         <p class="eyebrow" data-i18n="roadmapEyebrow">Roadmap</p>
-        <h2 id="roadmap-title" data-i18n="roadmapTitle">From setup to growth</h2>
+        <h2 id="roadmap-title" data-i18n="roadmapTitle">Ongoing work and future targets</h2>
         <ol class="timeline">
           <li class="timeline-item reveal">
-            <p class="timeline-date" data-i18n="road1Date">Jan–Mar 2027</p>
-            <h3 data-i18n="road1Title">Setup</h3>
-            <p data-i18n="road1Text">Prepare the sphere, app, and pilot with local fishermen.</p>
+            <p class="timeline-date" data-i18n="road1Date">Jan–Mar 2027 · Ongoing</p>
+            <h3 data-i18n="road1Title">Current setup</h3>
+            <p data-i18n="road1Text">Continue the ESP32 prototype, test web application, and backend. Prepare later field tools. This work is in progress.</p>
           </li>
           <li class="timeline-item reveal">
-            <p class="timeline-date" data-i18n="road2Date">Apr–Sep 2027</p>
-            <h3 data-i18n="road2Title">Launch</h3>
-            <p data-i18n="road2Text">Run the pilot and learn from daily use on the water.</p>
+            <p class="timeline-date" data-i18n="road2Date">Apr–Sep 2027 · Future target</p>
+            <h3 data-i18n="road2Title">Pilot target</h3>
+            <p data-i18n="road2Text">A later target is to test planned tools with local fishermen, if the work is ready. This has not been completed.</p>
           </li>
           <li class="timeline-item reveal">
-            <p class="timeline-date" data-i18n="road3Date">From Oct 2027</p>
-            <h3 data-i18n="road3Title">Growth</h3>
-            <p data-i18n="road3Text">Extend the same approach to more small fishermen in the Red Sea.</p>
+            <p class="timeline-date" data-i18n="road3Date">From Oct 2027 · Future target</p>
+            <h3 data-i18n="road3Title">Growth target</h3>
+            <p data-i18n="road3Text">A later target is to extend the same approach to more small-scale fishermen in the Red Sea and wider Gulf region.</p>
           </li>
         </ol>
       </div>
@@ -302,47 +352,14 @@
       <div class="wrap contact-grid">
         <div>
           <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
-          <h2 id="contact-title" data-i18n="contactTitle">Join the pilot or write to us</h2>
-          <p class="lead" data-i18n="contactLead">Tell us who you are and how you would like to take part.</p>
-          <ul class="contact-details">
-            <li>
-              <span data-i18n="contactEmailLabel">Email</span>
-              <a href="mailto:hello@seer-aqaba.example" dir="ltr">hello@seer-aqaba.example</a>
-            </li>
-            <li>
-              <span data-i18n="contactPhoneLabel">Phone</span>
-              <a href="tel:+96235550148" dir="ltr">+962 3 555 0148</a>
-            </li>
-            <li>
-              <span data-i18n="contactSocialLabel">Social</span>
-              <span class="social-links">
-                <a href="https://example.com/seer-aqaba/instagram">Instagram</a>
-                <a href="https://example.com/seer-aqaba/linkedin">LinkedIn</a>
-                <a href="https://example.com/seer-aqaba/facebook">Facebook</a>
-              </span>
-            </li>
-          </ul>
+          <h2 id="contact-title" data-i18n="contactTitle">Pilot registration is not open yet</h2>
+          <p class="lead" data-i18n="contactLead">No public email, phone number, or social accounts are published for SEER yet. Online message sending is also not available on this site.</p>
         </div>
-
-        <form class="contact-form" name="contact" method="POST" action="success.html" data-netlify="true" netlify-honeypot="bot-field">
-          <input type="hidden" name="form-name" value="contact">
-          <p class="visually-hidden">
-            <label>Do not fill this in if you are human: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
-          </p>
-          <label for="name">
-            <span data-i18n="formName">Name</span>
-            <input id="name" name="name" type="text" autocomplete="name" required>
-          </label>
-          <label for="email">
-            <span data-i18n="formEmail">Email</span>
-            <input id="email" name="email" type="email" autocomplete="email" required>
-          </label>
-          <label for="message">
-            <span data-i18n="formMessage">Message</span>
-            <textarea id="message" name="message" rows="5" required></textarea>
-          </label>
-          <button class="btn btn-primary" type="submit" data-i18n="formSend">Send message</button>
-        </form>
+        <aside class="contact-form notice-card" aria-labelledby="contact-notice-title">
+          <h3 id="contact-notice-title" data-i18n="contactNoticeTitle">No submission form yet</h3>
+          <p data-i18n="contactNoticeText">This website is hosted as a static site and has no configured form service. A message cannot be sent from this page, and no confirmation of delivery will be shown.</p>
+          <p data-i18n="contactNoticeFollow">When a real contact channel is available, it will be published here.</p>
+        </aside>
       </div>
     </section>
   </main>
@@ -350,7 +367,7 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <p>SEER · <span data-i18n="heroPlace">Aqaba, Jordan</span></p>
-      <p data-i18n="footerNote">Suitability guidance is not a promise of a catch.</p>
+      <p data-i18n="footerNote">SEER does not detect fish, guarantee a catch, or determine legal fishing permissions.</p>
     </div>
   </footer>
 
