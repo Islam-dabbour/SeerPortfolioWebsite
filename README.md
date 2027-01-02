@@ -1,17 +1,18 @@
 # SEER
 
-One-page portfolio site for SEER, a startup from Aqaba, Jordan.
+One-page site for SEER, an early-stage marine technology project based in Aqaba, Jordan.
 
-Plain HTML, CSS, and JavaScript. No backend. Ready to deploy on Netlify.
+Plain HTML, CSS, and JavaScript. No framework and no application backend in this repository. The live site is hosted on Vercel.
 
 ## Files
 
-- `index.html` — page content, Netlify contact form, language toggle, suitability demo
+- `index.html` — page content, language toggle, suitability demo, and contact status
 - `styles.css` — ocean theme, mobile-first layout, RTL, reduced-motion support
 - `script.js` — English/Arabic switching, mobile menu, demo sliders, scroll-in animation
-- `success.html` — thank-you page after a Netlify form submission
+- `success.html` — honest status page; it does not claim that a message was sent
+- `404.html` — SEER-styled not-found page used by Vercel
 - `favicon.svg` — SEER mark
-- `netlify.toml` — publish the site root
+- `vercel.json` — static hosting headers for Vercel
 
 ## Local preview
 
@@ -21,16 +22,33 @@ python3 -m http.server 8000
 
 Open `http://127.0.0.1:8000`.
 
-## Netlify
+Unknown paths show the browser or local server 404 page during this simple preview. Vercel serves `404.html` for missing routes after deploy.
 
-1. Create a new site from this repository.
-2. Publish directory: `.` (already set in `netlify.toml`).
-3. After the first deploy, open **Forms** in the Netlify dashboard to see `contact` submissions.
+## Hosting
 
-The contact form uses Netlify Forms (`data-netlify="true"`). The page currently shows sample contact details for the project: `hello@seer-aqaba.example`, `+962 3 555 0148`, and example Instagram, LinkedIn, and Facebook links.
+The project is deployed on Vercel as a static site. Publish the repository root. No build command is required.
+
+`vercel.json` sets `X-Content-Type-Options` and `Referrer-Policy`.
+
+## Contact
+
+No public email, phone number, or social accounts are published.
+
+The previous Netlify form cannot run on Vercel. This repository has no form provider, API key, or other submission backend. The contact section therefore explains that pilot registration and online message sending are not available yet. The site does not show a fake success confirmation.
+
+To add a real contact channel later:
+
+1. Publish only verified contact details.
+2. If a form is added, configure a provider that works on Vercel, such as a hosted form endpoint or a serverless function with the required environment variables.
+3. Do not restore `success.html` as a delivery confirmation unless a real submission has succeeded.
+
+No environment variables are required for the current static site.
 
 ## Notes
 
-- Problem statistics are cited from the JREDS/GIZ booklet, *Local Fish in Aqaba* (2015).
-- The suitability sliders are an illustrative demo, not real predictions.
-- No testimonials, partners, extra statistics, or prices are included.
+- Problem statistics are historical figures from the JREDS/GIZ booklet, *Local Fish in Aqaba* (2015). They are not presented as current statistics.
+- The existing Smart Sphere prototype is ESP32-based and measures water temperature and TDS.
+- A test web application and backend have been developed. The intended workflow is Measure → Match → Guide → Record; only measurement is available in the prototype today.
+- GPS, maps, species suitability guidance, catch logging, and further data insights are planned or in development, not completed.
+- The suitability sliders are an illustrative demo, not a scientifically validated prediction model.
+- SEER does not detect fish underwater, guarantee catches, or determine legal fishing permissions.

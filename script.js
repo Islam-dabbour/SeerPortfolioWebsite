@@ -7,18 +7,24 @@
       menuClose: "Close menu",
       navProblem: "Problem",
       navSolution: "Solution",
-      navWhy: "Why SEER",
       navProducts: "Products",
       navAbout: "About",
+      navVision: "Vision",
+      navValues: "Values",
       navRoadmap: "Roadmap",
       navContact: "Contact",
-      joinPilot: "Join the pilot",
+      viewStatus: "Project status",
       heroPlace: "Aqaba, Jordan",
-      slogan: "Fishermen can't see underwater, but they can SEER.",
+      slogan: "Environmental measurements to support fishing decisions.",
+      heroNote:
+        "SEER does not detect fish underwater, guarantee a catch, or decide whether a fish may legally be caught.",
       problemEyebrow: "The problem",
       problemTitle: "Little local data for the next fishing spot",
       problemLead:
         "Fishermen in Aqaba often choose where to fish with little local data about the water in front of them.",
+      problemHistory:
+        "The figures below are historical data from 2015. They are not current statistics.",
+      statHistorical: "Historical, 2015",
       stat1Number: "about 1 in 4",
       stat1Label: "boats returned empty",
       stat2Number: "about 80 of 350+",
@@ -27,21 +33,23 @@
       solutionEyebrow: "The solution",
       solutionTitle: "Measure, match, guide, record",
       solutionLead:
-        "A sensor sphere and app compare sea conditions and catch records to show high, medium, or low suitability. SEER does not promise a catch.",
+        "SEER aims to support fishermen's decisions with environmental measurements and local knowledge. Temperature and TDS readings can help describe local water conditions. Species suitability guidance is planned, not a completed feature. SEER does not identify fish or determine legal fishing permissions.",
       flowMeasure: "Measure",
-      flowMeasureText: "Read local sea conditions from the boat.",
+      flowMeasureText:
+        "The ESP32 prototype measures water temperature and TDS. GPS and maps are planned.",
       flowMatch: "Match",
       flowMatchText:
-        "Compare those readings with catch records and local species.",
+        "Species suitability assessments are planned. They are not available as a finished tool.",
       flowGuide: "Guide",
-      flowGuideText: "Show high, medium, or low suitability for the day.",
+      flowGuideText:
+        "Practical guidance from measurements and local knowledge is planned. It will not promise a catch.",
       flowRecord: "Record",
       flowRecordText:
-        "Save the trip so later advice can learn from real catches.",
+        "Catch logging is planned so later work can learn from real trips.",
       demoTitle: "Suitability demo",
-      demoNote: "Illustrative demo, not real predictions",
+      demoNote: "Illustrative demo, not a scientifically validated prediction model",
       demoCopy:
-        "Move the sliders to see how temperature and depth change a simple suitability label for two local species. This is a teaching example, not a forecast.",
+        "Move the sliders to see how temperature and depth change a simple suitability label for two local species. Depth is part of this teaching example. The current prototype measures temperature and TDS, not depth. This is not a forecast, a fish detection tool, or a legal assessment.",
       demoTemp: "Temperature",
       demoDepth: "Depth",
       tempMin: "18°C",
@@ -58,83 +66,122 @@
       medium: "Medium",
       low: "Low",
       whyEyebrow: "Why SEER",
-      whyTitle: "Built around the boat, the catch, and the cost",
-      why1Title: "Boat-level readings",
+      whyTitle: "Built around local water, local knowledge, and practical tools",
+      why1Title: "Local measurements",
       why1Text:
-        "Conditions are measured where the fisherman actually works, not only from distant averages.",
-      why2Title: "Local Aqaba species",
+        "The prototype is meant to measure conditions in the water being considered, starting with temperature and TDS.",
+      why2Title: "Local knowledge",
       why2Text:
-        "Guidance is framed around species fishermen in Aqaba already know and target.",
-      why3Title: "Learning from catches",
+        "The project aims to support decisions with environmental measurements and fishermen's experience.",
+      why3Title: "Honest limits",
       why3Text:
-        "Catch records help the advice stay tied to what fishermen actually bring back.",
-      why4Title: "Affordable",
-      why4Text: "The tools are meant to stay within reach of small fishing boats.",
+        "SEER does not detect fish, guarantee a catch, or decide whether fishing is legally permitted.",
+      why4Title: "Accessible tools",
+      why4Text: "The tools are meant to stay practical for small-scale fishermen.",
       productsEyebrow: "Products",
-      productsTitle: "Three pieces of one daily picture",
-      statusDev: "In development",
+      productsTitle: "What exists now, and what is planned",
+      productsLead:
+        "The Smart Sphere prototype and the software foundation already exist. The intended workflow is Measure → Match → Guide → Record. Only measurement is available in the prototype today. Location tools, species guidance, catch logging, and further insights are planned.",
+      systemTitle: "How the pieces relate",
+      systemNote:
+        "This diagram shows the project structure. It is not a photograph of hardware or the application.",
+      systemHardware: "Smart Sphere",
+      systemHardwareText: "ESP32 prototype · temperature and TDS",
+      systemSoftware: "Test web app and backend",
+      systemSoftwareText: "API and database foundation",
+      systemPlanned: "Field tools",
+      systemPlannedText: "GPS, maps, suitability, catch logs",
+      statusExisting: "Existing prototype",
+      statusSoftware: "Existing software",
       statusPlanned: "Planned",
       product1Title: "Smart Sphere",
-      product1Text: "A sensor sphere for boat-level sea readings.",
-      product2Title: "SEER app",
-      product2Text:
-        "An app that turns readings and catch records into simple suitability guidance.",
-      product3Title: "Data insights",
-      product3Text: "A later view of recorded conditions and catches.",
+      product1Item1: "ESP32-based hardware",
+      product1Item2: "Temperature measurement",
+      product1Item3: "TDS measurement",
+      product2Title: "Software foundation",
+      product2Item1: "Test web application",
+      product2Item2: "Backend/API and database implementation",
+      product3Title: "Planned capabilities",
+      product3Item1: "GPS integration",
+      product3Item2: "Maps and location-based information",
+      product3Item3: "Species suitability assessments",
+      product3Item4: "Catch logging",
+      product3Item5: "Further data insights",
       aboutEyebrow: "About",
-      aboutTitle: "Started in Aqaba, with fishermen and a prototype",
+      aboutTitle: "An early-stage marine technology project in Aqaba",
       aboutLead:
-        "SEER is a startup from Aqaba, Jordan. The work so far is early, practical, and close to the people who fish these waters.",
-      about1: "Founded at the Blue Economy Hackathon, where the team placed 3rd.",
-      about2: "Shaped by interviews with fishermen and experts.",
-      about3: "An ESP32 prototype measures temperature and dissolved solids.",
-      about4: "A test web app explores how guidance could be shown.",
+        "SEER is an early-stage marine technology project based in Aqaba, Jordan. The work so far is practical and still in development.",
+      about1: "The project achieved third place at the Blue Economy Hackathon.",
+      about2: "The existing ESP32 prototype measures water temperature and TDS.",
+      about3: "A test web application and backend have been developed.",
+      about4:
+        "GPS, maps, species suitability guidance, and catch logging are planned or in development, not completed.",
       visionEyebrow: "Vision",
-      visionTitle: "Know the water before fishing",
+      visionTitle: "Data-supported fishing for small-scale fishermen",
       visionText:
-        "Every small fisherman in the Red Sea knows the water before fishing.",
+        "To make data-supported and responsible fishing accessible to small-scale fishermen across the Red Sea and the wider Gulf region.",
       missionEyebrow: "Mission",
-      missionTitle: "Simple daily advice",
+      missionTitle: "Measurements, technology, and local knowledge",
       missionText:
-        "Turn sea readings and fishermen's experience into simple daily advice.",
+        "To combine marine environmental measurements, technology and local fishing knowledge into practical tools that help fishermen better understand their fishing environments and make informed decisions.",
       valuesEyebrow: "Values",
       valuesTitle: "How SEER wants to work",
-      value1: "Respect experience",
+      value1: "Respect for experience",
       value1Text:
         "Fishermen already read the sea. SEER should add to that knowledge.",
-      value2: "Honesty",
-      value2Text: "Show suitability clearly, and never promise a catch.",
-      value3: "Affordability",
-      value3Text: "Keep the tools practical for small boats.",
-      value4: "Care for the sea",
-      value4Text: "Better local knowledge should support careful fishing.",
+      value2: "Honesty and scientific integrity",
+      value2Text:
+        "Show what is measured, what is planned, and never promise a catch.",
+      value3: "Affordability and accessibility",
+      value3Text:
+        "Keep the tools practical and reachable for small-scale fishermen.",
+      value4: "Adaptability",
+      value4Text:
+        "Learn from local conditions, field use, and fishermen's experience.",
+      value5: "Marine responsibility",
+      value5Text:
+        "Better local knowledge should support careful, responsible fishing.",
       roadmapEyebrow: "Roadmap",
-      roadmapTitle: "From setup to growth",
-      road1Date: "Jan–Mar 2027",
-      road1Title: "Setup",
-      road1Text: "Prepare the sphere, app, and pilot with local fishermen.",
-      road2Date: "Apr–Sep 2027",
-      road2Title: "Launch",
-      road2Text: "Run the pilot and learn from daily use on the water.",
-      road3Date: "From Oct 2027",
-      road3Title: "Growth",
+      roadmapTitle: "Ongoing work and future targets",
+      road1Date: "Jan–Mar 2027 · Ongoing",
+      road1Title: "Current setup",
+      road1Text:
+        "Continue the ESP32 prototype, test web application, and backend. Prepare later field tools. This work is in progress.",
+      road2Date: "Apr–Sep 2027 · Future target",
+      road2Title: "Pilot target",
+      road2Text:
+        "A later target is to test planned tools with local fishermen, if the work is ready. This has not been completed.",
+      road3Date: "From Oct 2027 · Future target",
+      road3Title: "Growth target",
       road3Text:
-        "Extend the same approach to more small fishermen in the Red Sea.",
+        "A later target is to extend the same approach to more small-scale fishermen in the Red Sea and wider Gulf region.",
       contactEyebrow: "Contact",
-      contactTitle: "Join the pilot or write to us",
+      contactTitle: "Pilot registration is not open yet",
       contactLead:
-        "Tell us who you are and how you would like to take part.",
-      contactEmailLabel: "Email",
-      contactPhoneLabel: "Phone",
-      contactSocialLabel: "Social",
-      formName: "Name",
-      formEmail: "Email",
-      formMessage: "Message",
-      formSend: "Send message",
-      footerNote: "Suitability guidance is not a promise of a catch.",
-      pageTitle: "SEER — Fishermen can't see underwater, but they can SEER",
+        "No public email, phone number, or social accounts are published for SEER yet. Online message sending is also not available on this site.",
+      contactNoticeTitle: "No submission form yet",
+      contactNoticeText:
+        "This website is hosted as a static site and has no configured form service. A message cannot be sent from this page, and no confirmation of delivery will be shown.",
+      contactNoticeFollow:
+        "When a real contact channel is available, it will be published here.",
+      footerNote:
+        "SEER does not detect fish, guarantee a catch, or determine legal fishing permissions.",
+      pageTitle: "SEER — Environmental measurements for fishing decisions",
       pageDescription:
-        "SEER is an Aqaba startup helping small fishermen read local sea conditions. Sensor sphere, app, and daily suitability guidance — without promising a catch.",
+        "SEER is an early-stage marine technology project in Aqaba, Jordan. An ESP32 prototype measures temperature and TDS. Species guidance, GPS, maps, and catch logging are planned.",
+      successTitle: "No message sent — SEER",
+      successDescription:
+        "This page does not confirm a message. Online submission is not available on the SEER site.",
+      successHeading: "No message was sent",
+      successText:
+        "Online message sending is not available on this site. Visiting this page does not mean a message was delivered.",
+      successBack: "Back to SEER",
+      notFoundTitle: "Page not found — SEER",
+      notFoundDescription: "This SEER page could not be found.",
+      notFoundHeading: "Page not found",
+      notFoundText:
+        "This address is not part of the SEER site. Return to the homepage to continue.",
+      notFoundBack: "Back to SEER",
       langButton: "العربية",
       langButtonLang: "ar",
       langAria: "Switch language to Arabic",
@@ -148,18 +195,24 @@
       menuClose: "إغلاق القائمة",
       navProblem: "المشكلة",
       navSolution: "الحل",
-      navWhy: "لماذا SEER",
       navProducts: "المنتجات",
       navAbout: "من نحن",
+      navVision: "الرؤية",
+      navValues: "القيم",
       navRoadmap: "خارطة الطريق",
       navContact: "تواصل",
-      joinPilot: "انضم إلى التجربة",
+      viewStatus: "حالة المشروع",
       heroPlace: "العقبة، الأردن",
-      slogan: "الصيادون لا يرون ما تحت الماء، لكنهم يستطيعون SEER.",
+      slogan: "قياسات بيئية لدعم قرارات الصيد.",
+      heroNote:
+        "SEER لا تكشف الأسماك تحت الماء، ولا تضمن مصيدًا، ولا تقرر ما إذا كان يجوز قانونًا صيد سمكة.",
       problemEyebrow: "المشكلة",
       problemTitle: "بيانات محلية قليلة لاختيار موقع الصيد التالي",
       problemLead:
         "غالبًا ما يختار الصيادون في العقبة مكان الصيد مع بيانات محلية قليلة عن المياه أمامهم.",
+      problemHistory:
+        "الأرقام أدناه بيانات تاريخية من عام 2015. وهي ليست إحصاءات حالية.",
+      statHistorical: "تاريخي، 2015",
       stat1Number: "نحو 1 من كل 4",
       stat1Label: "قوارب عادت فارغة",
       stat2Number: "نحو 80 من أكثر من 350",
@@ -168,19 +221,23 @@
       solutionEyebrow: "الحل",
       solutionTitle: "قِس، طابِق، وجِّه، سجِّل",
       solutionLead:
-        "تقارن كرة الاستشعار والتطبيق ظروف البحر وسجلات المصيد لإظهار ملاءمة مرتفعة أو متوسطة أو منخفضة. SEER لا يعد بمصيد.",
+        "تهدف SEER إلى دعم قرارات الصيادين بالقياسات البيئية والمعرفة المحلية. يمكن لقراءات الحرارة والمواد الصلبة الذائبة أن تساعد في وصف ظروف المياه المحلية. إرشاد ملاءمة الأنواع مخطط وليس ميزة مكتملة. SEER لا تحدد الأسماك ولا تقرر أذونات الصيد القانونية.",
       flowMeasure: "القياس",
-      flowMeasureText: "قراءة ظروف البحر المحلية من القارب.",
+      flowMeasureText:
+        "يقيس النموذج الأولي بـ ESP32 حرارة الماء والمواد الصلبة الذائبة. نظام تحديد المواقع والخرائط مخطط.",
       flowMatch: "المطابقة",
-      flowMatchText: "مقارنة تلك القراءات بسجلات المصيد والأنواع المحلية.",
+      flowMatchText:
+        "تقييمات ملاءمة الأنواع مخطط لها. وهي غير متاحة كأداة مكتملة.",
       flowGuide: "التوجيه",
-      flowGuideText: "إظهار ملاءمة مرتفعة أو متوسطة أو منخفضة لذلك اليوم.",
+      flowGuideText:
+        "الإرشاد العملي من القياسات والمعرفة المحلية مخطط. ولن يعد بمصيد.",
       flowRecord: "التسجيل",
-      flowRecordText: "حفظ الرحلة حتى تتعلم النصيحة لاحقًا من المصيد الحقيقي.",
+      flowRecordText:
+        "تسجيل المصيد مخطط حتى يتعلم العمل لاحقًا من الرحلات الحقيقية.",
       demoTitle: "عرض الملاءمة",
-      demoNote: "عرض توضيحي، وليس تنبؤات حقيقية",
+      demoNote: "عرض توضيحي، وليس نموذج تنبؤ متحققًا علميًا",
       demoCopy:
-        "حرّك المنزلقين لترى كيف تغيّر الحرارة والعمق تصنيف الملاءمة لنوعين محليين. هذا مثال تعليمي وليس توقعًا.",
+        "حرّك المنزلقين لترى كيف تغيّر الحرارة والعمق تصنيف الملاءمة لنوعين محليين. العمق جزء من هذا المثال التعليمي. النموذج الأولي الحالي يقيس الحرارة والمواد الصلبة الذائبة، وليس العمق. هذا ليس توقعًا ولا أداة لكشف الأسماك ولا تقييمًا قانونيًا.",
       demoTemp: "درجة الحرارة",
       demoDepth: "العمق",
       tempMin: "18°C",
@@ -197,79 +254,117 @@
       medium: "متوسط",
       low: "منخفض",
       whyEyebrow: "لماذا SEER",
-      whyTitle: "مصمم حول القارب والمصيد والتكلفة",
-      why1Title: "قراءات على مستوى القارب",
+      whyTitle: "مصمم حول المياه المحلية والمعرفة المحلية والأدوات العملية",
+      why1Title: "قياسات محلية",
       why1Text:
-        "تُقاس الظروف حيث يعمل الصياد فعلًا، وليس فقط من متوسطات بعيدة.",
-      why2Title: "أنواع العقبة المحلية",
+        "النموذج الأولي مقصود لقياس ظروف المياه قيد النظر، بدءًا بالحرارة والمواد الصلبة الذائبة.",
+      why2Title: "معرفة محلية",
       why2Text:
-        "تُصاغ النصيحة حول أنواع يعرفها صيادو العقبة ويستهدفونها أصلًا.",
-      why3Title: "التعلّم من المصيد",
-      why3Text: "تساعد سجلات المصيد على إبقاء النصيحة مرتبطة بما يعود به الصيادون.",
-      why4Title: "تكلفة ميسورة",
-      why4Text: "الأدوات مقصودة لتبقى في متناول قوارب الصيد الصغيرة.",
+        "يهدف المشروع إلى دعم القرارات بالقياسات البيئية وخبرة الصيادين.",
+      why3Title: "حدود واضحة",
+      why3Text:
+        "SEER لا تكشف الأسماك، ولا تضمن مصيدًا، ولا تقرر ما إذا كان الصيد مسموحًا قانونًا.",
+      why4Title: "أدوات ميسّرة",
+      why4Text: "الأدوات مقصودة لتبقى عملية لصغار الصيادين.",
       productsEyebrow: "المنتجات",
-      productsTitle: "ثلاث قطع لصورة يومية واحدة",
-      statusDev: "قيد التطوير",
+      productsTitle: "ما هو موجود الآن، وما هو مخطط",
+      productsLead:
+        "النموذج الأولي للكرة الذكية والأساس البرمجي موجودان بالفعل. سير العمل المقصود هو: قِس، طابِق، وجِّه، سجِّل. القياس وحده متاح في النموذج الأولي اليوم. أدوات الموقع وإرشاد الأنواع وتسجيل المصيد والمزيد من الرؤى مخطط لها.",
+      systemTitle: "كيف ترتبط الأجزاء",
+      systemNote:
+        "يوضح هذا المخطط بنية المشروع. وهو ليس صورة للأجهزة أو التطبيق.",
+      systemHardware: "الكرة الذكية",
+      systemHardwareText: "نموذج ESP32 الأولي · الحرارة والمواد الصلبة الذائبة",
+      systemSoftware: "تطبيق ويب تجريبي وخلفية",
+      systemSoftwareText: "أساس واجهة برمجية وقاعدة بيانات",
+      systemPlanned: "أدوات ميدانية",
+      systemPlannedText: "تحديد المواقع والخرائط والملاءمة وسجلات المصيد",
+      statusExisting: "نموذج أولي موجود",
+      statusSoftware: "برمجيات موجودة",
       statusPlanned: "مخطط",
       product1Title: "الكرة الذكية",
-      product1Text: "كرة استشعار لقراءات البحر على مستوى القارب.",
-      product2Title: "تطبيق SEER",
-      product2Text:
-        "تطبيق يحوّل القراءات وسجلات المصيد إلى إرشاد بسيط عن الملاءمة.",
-      product3Title: "رؤى البيانات",
-      product3Text: "عرض لاحق للظروف والمصيد المسجَّلين.",
+      product1Item1: "أجهزة قائمة على ESP32",
+      product1Item2: "قياس الحرارة",
+      product1Item3: "قياس المواد الصلبة الذائبة",
+      product2Title: "الأساس البرمجي",
+      product2Item1: "تطبيق ويب تجريبي",
+      product2Item2: "تنفيذ خلفية وواجهة برمجية وقاعدة بيانات",
+      product3Title: "قدرات مخطط لها",
+      product3Item1: "دمج نظام تحديد المواقع",
+      product3Item2: "خرائط ومعلومات مرتبطة بالموقع",
+      product3Item3: "تقييمات ملاءمة الأنواع",
+      product3Item4: "تسجيل المصيد",
+      product3Item5: "مزيد من رؤى البيانات",
       aboutEyebrow: "من نحن",
-      aboutTitle: "بدأت في العقبة، مع الصيادين ونموذج أولي",
+      aboutTitle: "مشروع تقنية بحرية في مرحلة مبكرة في العقبة",
       aboutLead:
-        "SEER شركة ناشئة من العقبة في الأردن. العمل حتى الآن مبكر وعملي وقريب من الذين يصطادون في هذه المياه.",
-      about1: "تأسست في هاكاثون الاقتصاد الأزرق، حيث حلّ الفريق في المركز الثالث.",
-      about2: "تشكّلت من خلال مقابلات مع صيادين وخبراء.",
-      about3: "نموذج أولي بـ ESP32 يقيس الحرارة والمواد الصلبة الذائبة.",
-      about4: "تطبيق ويب تجريبي يستكشف كيف يمكن عرض الإرشاد.",
+        "SEER مشروع تقنية بحرية في مرحلة مبكرة ومقره العقبة في الأردن. العمل حتى الآن عملي ولا يزال قيد التطوير.",
+      about1: "حقق المشروع المركز الثالث في هاكاثون الاقتصاد الأزرق.",
+      about2: "النموذج الأولي الحالي بـ ESP32 يقيس حرارة الماء والمواد الصلبة الذائبة.",
+      about3: "تم تطوير تطبيق ويب تجريبي وخلفية.",
+      about4:
+        "نظام تحديد المواقع والخرائط وإرشاد ملاءمة الأنواع وتسجيل المصيد مخطط لها أو قيد التطوير، وليست مكتملة.",
       visionEyebrow: "الرؤية",
-      visionTitle: "معرفة المياه قبل الصيد",
-      visionText: "كل صياد صغير في البحر الأحمر يعرف المياه قبل الصيد.",
+      visionTitle: "صيد مدعوم بالبيانات لصغار الصيادين",
+      visionText:
+        "جعل الصيد المدعوم بالبيانات والمسؤول متاحًا لصغار الصيادين في البحر الأحمر ومنطقة الخليج الأوسع.",
       missionEyebrow: "الرسالة",
-      missionTitle: "نصيحة يومية بسيطة",
+      missionTitle: "قياسات وتقنية ومعرفة محلية",
       missionText:
-        "تحويل قراءات البحر وخبرة الصيادين إلى نصيحة يومية بسيطة.",
+        "الجمع بين القياسات البيئية البحرية والتقنية ومعرفة الصيد المحلية في أدوات عملية تساعد الصيادين على فهم بيئات صيدهم بشكل أفضل واتخاذ قرارات مستنيرة.",
       valuesEyebrow: "القيم",
       valuesTitle: "كيف تريد SEER أن تعمل",
       value1: "احترام الخبرة",
       value1Text: "الصيادون يقرأون البحر أصلًا. على SEER أن تضيف إلى تلك المعرفة.",
-      value2: "الصدق",
-      value2Text: "إظهار الملاءمة بوضوح، وعدم الوعد بمصيد أبدًا.",
-      value3: "التكلفة الميسورة",
-      value3Text: "إبقاء الأدوات عملية للقوارب الصغيرة.",
-      value4: "العناية بالبحر",
-      value4Text: "المعرفة المحلية الأفضل ينبغي أن تدعم صيدًا حذرًا.",
+      value2: "الصدق والنزاهة العلمية",
+      value2Text: "إظهار ما يُقاس وما هو مخطط، وعدم الوعد بمصيد أبدًا.",
+      value3: "التكلفة الميسورة وإمكانية الوصول",
+      value3Text: "إبقاء الأدوات عملية وفي متناول صغار الصيادين.",
+      value4: "القدرة على التكيف",
+      value4Text: "التعلم من الظروف المحلية والاستخدام الميداني وخبرة الصيادين.",
+      value5: "المسؤولية البحرية",
+      value5Text: "المعرفة المحلية الأفضل ينبغي أن تدعم صيدًا حذرًا ومسؤولًا.",
       roadmapEyebrow: "خارطة الطريق",
-      roadmapTitle: "من التأسيس إلى النمو",
-      road1Date: "يناير–مارس 2027",
-      road1Title: "التأسيس",
-      road1Text: "تجهيز الكرة والتطبيق والتجربة مع الصيادين المحليين.",
-      road2Date: "أبريل–سبتمبر 2027",
-      road2Title: "الإطلاق",
-      road2Text: "تشغيل التجربة والتعلّم من الاستخدام اليومي على الماء.",
-      road3Date: "من أكتوبر 2027",
-      road3Title: "النمو",
-      road3Text: "توسيع النهج نفسه ليشمل مزيدًا من الصيادين الصغار في البحر الأحمر.",
+      roadmapTitle: "عمل جارٍ وأهداف مستقبلية",
+      road1Date: "يناير–مارس 2027 · جارٍ",
+      road1Title: "التجهيز الحالي",
+      road1Text:
+        "مواصلة نموذج ESP32 الأولي وتطبيق الويب التجريبي والخلفية. تجهيز أدوات ميدانية لاحقة. هذا العمل قيد التنفيذ.",
+      road2Date: "أبريل–سبتمبر 2027 · هدف مستقبلي",
+      road2Title: "هدف التجربة",
+      road2Text:
+        "الهدف اللاحق هو اختبار الأدوات المخطط لها مع الصيادين المحليين إذا كان العمل جاهزًا. هذا لم يكتمل.",
+      road3Date: "من أكتوبر 2027 · هدف مستقبلي",
+      road3Title: "هدف النمو",
+      road3Text:
+        "الهدف اللاحق هو توسيع النهج نفسه ليشمل مزيدًا من صغار الصيادين في البحر الأحمر ومنطقة الخليج الأوسع.",
       contactEyebrow: "تواصل",
-      contactTitle: "انضم إلى التجربة أو راسلنا",
+      contactTitle: "التسجيل في التجربة غير متاح بعد",
       contactLead:
-        "أخبرنا من أنت وكيف تود المشاركة.",
-      contactEmailLabel: "البريد الإلكتروني",
-      contactPhoneLabel: "الهاتف",
-      contactSocialLabel: "وسائل التواصل",
-      formName: "الاسم",
-      formEmail: "البريد الإلكتروني",
-      formMessage: "الرسالة",
-      formSend: "إرسال الرسالة",
-      footerNote: "إرشاد الملاءمة ليس وعدًا بمصيد.",
-      pageTitle: "SEER — الصيادون لا يرون ما تحت الماء، لكنهم يستطيعون SEER",
+        "لا يوجد بريد إلكتروني أو رقم هاتف أو حسابات تواصل عامة منشورة لـ SEER بعد. إرسال الرسائل عبر الإنترنت غير متاح أيضًا على هذا الموقع.",
+      contactNoticeTitle: "لا يوجد نموذج إرسال بعد",
+      contactNoticeText:
+        "هذا الموقع مستضاف كموقع ثابت وليس لديه خدمة نماذج مهيأة. لا يمكن إرسال رسالة من هذه الصفحة، ولن تظهر أي تأكيد بالتسليم.",
+      contactNoticeFollow:
+        "عندما تتوفر قناة تواصل حقيقية، ستُنشر هنا.",
+      footerNote:
+        "SEER لا تكشف الأسماك، ولا تضمن مصيدًا، ولا تحدد أذونات الصيد القانونية.",
+      pageTitle: "SEER — قياسات بيئية لقرارات الصيد",
       pageDescription:
-        "SEER شركة ناشئة من العقبة تساعد صغار الصيادين على قراءة ظروف البحر المحلية. كرة استشعار وتطبيق وإرشاد يومي عن الملاءمة دون وعد بمصيد.",
+        "SEER مشروع تقنية بحرية في مرحلة مبكرة في العقبة، الأردن. نموذج ESP32 الأولي يقيس الحرارة والمواد الصلبة الذائبة. إرشاد الأنواع وتحديد المواقع والخرائط وتسجيل المصيد مخطط لها.",
+      successTitle: "لم تُرسل رسالة — SEER",
+      successDescription:
+        "هذه الصفحة لا تؤكد إرسال رسالة. الإرسال عبر الإنترنت غير متاح على موقع SEER.",
+      successHeading: "لم تُرسل أي رسالة",
+      successText:
+        "إرسال الرسائل عبر الإنترنت غير متاح على هذا الموقع. زيارة هذه الصفحة لا تعني أن رسالة قد سُلّمت.",
+      successBack: "العودة إلى SEER",
+      notFoundTitle: "الصفحة غير موجودة — SEER",
+      notFoundDescription: "تعذر العثور على صفحة SEER هذه.",
+      notFoundHeading: "الصفحة غير موجودة",
+      notFoundText:
+        "هذا العنوان ليس جزءًا من موقع SEER. عد إلى الصفحة الرئيسية للمتابعة.",
+      notFoundBack: "العودة إلى SEER",
       langButton: "English",
       langButtonLang: "en",
       langAria: "التبديل إلى الإنجليزية",
@@ -292,6 +387,7 @@
   const tempValue = document.querySelector("#temp-value");
   const depthValue = document.querySelector("#depth-value");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const page = document.body.getAttribute("data-page") || "home";
 
   let currentLang = "en";
 
@@ -307,14 +403,25 @@
     return "low";
   }
 
+  function pageMeta(dict) {
+    if (page === "success") {
+      return { title: dict.successTitle, description: dict.successDescription };
+    }
+    if (page === "notfound") {
+      return { title: dict.notFoundTitle, description: dict.notFoundDescription };
+    }
+    return { title: dict.pageTitle, description: dict.pageDescription };
+  }
+
   function applyTranslations(lang) {
     const dict = translations[lang];
+    const metaCopy = pageMeta(dict);
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-    document.title = dict.pageTitle;
+    document.title = metaCopy.title;
 
     const meta = document.querySelector('meta[name="description"]');
-    if (meta) meta.setAttribute("content", dict.pageDescription);
+    if (meta) meta.setAttribute("content", metaCopy.description);
 
     document.querySelectorAll("[data-i18n]").forEach(function (node) {
       const key = node.getAttribute("data-i18n");
@@ -383,6 +490,7 @@
 
   function initReveal() {
     const items = document.querySelectorAll(".reveal");
+    if (!items.length) return;
     if (reduceMotion.matches || !("IntersectionObserver" in window)) {
       items.forEach(function (item) {
         item.classList.add("is-visible");
@@ -422,7 +530,7 @@
     });
 
     document.addEventListener("click", function (event) {
-      if (!header.contains(event.target)) closeMenu();
+      if (header && !header.contains(event.target)) closeMenu();
     });
   }
 
